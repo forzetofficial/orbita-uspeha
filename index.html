@@ -1,0 +1,9 @@
+<!doctype html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><meta name="theme-color" content="#ffffff"><script>
+let dark=matchMedia('(prefers-color-scheme: dark)').matches
+try{const theme=localStorage.getItem('orbita-theme');if(theme)dark=theme==='dark'}catch{}
+document.documentElement.dataset.theme=dark?'dark':'light'
+document.documentElement.style.backgroundColor=dark?'#090f20':'#fff'
+document.querySelector('[name=theme-color]').content=dark?'#090f20':'#fff'
+</script><title>Орбита успеха</title><link rel="icon" href="/orbita-uspeha/orbit.svg">  <script type="module" crossorigin src="/orbita-uspeha/assets/index-BDmKRkVD.js"></script>
+  <link rel="stylesheet" crossorigin href="/orbita-uspeha/assets/index-VKG1SQA3.css">
+</head><body style="margin:0"><div id="root"></div></body></html>
